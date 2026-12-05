@@ -1,0 +1,90 @@
+[
+    {
+        "id": "20261201180037908921",
+        "time": "2026-12-01T18:00:37.909508",
+        "amount": "100",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.91794",
+        "result": "91.79",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261201180515570177",
+        "time": "2026-12-01T18:05:15.570982",
+        "amount": "20",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.91794",
+        "result": "18.36",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203120108393867",
+        "time": "2026-12-03T12:01:08.394988",
+        "amount": "100",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.92115",
+        "result": "92.12",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203120213829463",
+        "time": "2026-12-03T12:02:13.830066",
+        "amount": "100",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.92115",
+        "result": "92.12",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203120214568934",
+        "time": "2026-12-03T12:02:14.570510",
+        "amount": "100",
+        "from": "USD",
+        "to": "JPY",
+        "rate": "161.36",
+        "result": "16136.00",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203124512592635",
+        "time": "2026-12-03T12:45:12.594163",
+        "amount": "100",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.92115",
+        "result": "92.12",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203124600200094",
+        "time": "2026-12-03T12:46:00.201444",
+        "amount": "100",
+        "from": "USD",
+        "to": "EUR",
+        "rate": "0.92115",
+        "result": "92.12",
+        "rate_date": null,
+        "offline": false
+    },
+    {
+        "id": "20261203124601321640",
+        "time": "2026-12-03T12:46:01.322374",
+        "amount": "100",
+        "from": "USD",
+        "to": "JPY",
+        "rate": "161.36",
+        "result": "16136.00",
+        "rate_date": null,
+        "offline": false
+    }
+]
