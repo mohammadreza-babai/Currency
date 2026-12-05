@@ -1,3 +1,7 @@
-result-file/
+history.json
+rate_cache.json
+favorites.json
+alerts.json
+conversion_history.csv
 __pycache__/
 .pytest_cache/
