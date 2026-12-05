@@ -1,7 +1,22 @@
-history.json
-rate_cache.json
-favorites.json
-alerts.json
-conversion_history.csv
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
