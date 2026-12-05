@@ -14,11 +14,12 @@ from pathlib import Path
 
 API_URL = "https://api.frankfurter.app/latest"
 
-HISTORY_FILE = Path("history.json")
-CACHE_FILE = Path("rate_cache.json")
-FAVORITES_FILE = Path("favorites.json")
-ALERTS_FILE = Path("alerts.json")
+DATA_DIR = Path(__file__).parent / "result-file"
 
+HISTORY_FILE = DATA_DIR / "history.json"
+CACHE_FILE = DATA_DIR / "rate_cache.json"
+FAVORITES_FILE = DATA_DIR / "favorites.json"
+ALERTS_FILE = DATA_DIR / "alerts.json"
 TIMEOUT = 10
 
 SUPPORTED_CURRENCY_PATTERN = re.compile(r"^[A-Z]{3}$")
